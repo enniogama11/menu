@@ -1,0 +1,22 @@
+{
+  "name": "eureka-lounge-menu",
+  "version": "2.0.0",
+  "description": "Menu digital Eureka Lounge com Firebase",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "serve": "python -m http.server 3000"
+  },
+  "keywords": [
+    "menu",
+    "digital",
+    "firebase",
+    "restaurant"
+  ],
+  "author": "Eureka Lounge",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eurekalounge/menu-digital"
+  }
+}
